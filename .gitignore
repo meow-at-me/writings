@@ -1,0 +1,8 @@
+# OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# local drafts — 로컬 전용, push 자체가 안 됨 (공개 목록에서도 자동 제외)
+drafts/
+_*/
