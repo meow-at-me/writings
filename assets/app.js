@@ -176,19 +176,8 @@
   }
 
   function showWelcome() {
-    const logo = [
-      "  __        ___ _   _   _                 ",
-      "  \\ \\      / / | | | | (_)_ __   __ _ ___  ",
-      "   \\ \\ /\\ / /| | | | | | | '_ \\ / _` / __| ",
-      "    \\ V  V / | | | |_| | | | | | (_| \\__ \\ ",
-      "     \\_/\\_/  |_|  \\___/|_|_| |_|\\__, |___/ ",
-      "                               |___/      ",
-    ].join("\n");
     const w = el("div", "welcome");
-    w.innerHTML =
-      "<pre>" + esc(logo) + "</pre>" +
-      '<div class="wk">왼쪽 <b>탐색기</b>에서 글을 열거나, 아래 <b>터미널</b>에 <code>ls</code> 를 입력하세요.</div>' +
-      '<div class="wk"><kbd>Ctrl</kbd>+<kbd>`</kbd> 터미널 &nbsp; <kbd>Ctrl</kbd>+<kbd>B</kbd> 사이드바</div>';
+    w.innerHTML = '<div class="wk">no posts yet.</div>';
     edInner.appendChild(w);
     sbPos.textContent = "Ln 1, Col 1";
     sbLang.textContent = "Markdown";
